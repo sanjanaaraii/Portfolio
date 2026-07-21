@@ -7,6 +7,8 @@ import './App.css'
 import Navbar from './components/navbar'
 import Hero from './components/hero'
 import About from './components/about'
+import Skills from './components/skill'
+import Projects from './components/project'
 
 function App() {
   
@@ -16,6 +18,8 @@ function App() {
       <main className=" bg-[#ffeaf3] min-h-screen">
         <Hero />
         <About />
+        <Skills/>
+        <Projects/>
         
       </main>
     </>

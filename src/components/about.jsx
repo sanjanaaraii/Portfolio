@@ -1,7 +1,7 @@
 function About() {
   return (
     <section id="about" className="ml-[230px] bg-[#ffeaf3]">
-      <div className="mx-auto max-w-[1120px] bg-[#ffdcec] px-20 py-21">
+      <div className="mx-auto max-w-[1000px] bg-[#ffdcec] px-20 py-16">
 
         
         <p
@@ -18,16 +18,16 @@ function About() {
         </h2>
 
       
-        <div className="grid grid-cols-[1fr_390px] gap-28 items-start">
+        <div className="grid grid-cols-[1fr_370px] gap-13 items-start">
 
     
           <div
             className="space-y-12 font-['Manrope'] text-[19px] leading-[2.05] text-[#32142f]"
           >
             <p className="text-[16px] text-[#3a1030] font-['Jost']">
-              I'm a third-year Computer Science student who likes taking a
+              I'm a Computer Science student who likes taking a
               project from a blank repo to something people can actually click
-              through. Most of my work sits in the full-stack lane — React on
+              through. Most of my work sits in the full-stack lane: React on
               the front, Node and Express underneath, data living in MongoDB
               or SQL. <br></br>
               Outside of coursework, I keep circling back to two things:
