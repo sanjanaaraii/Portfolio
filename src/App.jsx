@@ -9,6 +9,7 @@ import Hero from './components/hero'
 import About from './components/about'
 import Skills from './components/skill'
 import Projects from './components/project'
+import Experience from './components/experience'
 
 function App() {
   
@@ -20,6 +21,7 @@ function App() {
         <About />
         <Skills/>
         <Projects/>
+        <Experience/>
         
       </main>
     </>
