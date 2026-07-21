@@ -8,3 +8,17 @@ body {
 .pixel {
   font-family: "Press Start 2P", monospace;
 }
+
+@keyframes floor {
+  from {
+    background-position: 0 0, 45px 45px;
+  }
+
+  to {
+    background-position: 0 90px, 45px 135px;
+  }
+}
+
+.animate-floor {
+  animation: floor 6s linear infinite;
+}
