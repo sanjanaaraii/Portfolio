@@ -6,13 +6,18 @@ import './App.css'
 
 import Navbar from './components/navbar'
 import Hero from './components/hero'
+import About from './components/about'
 
 function App() {
   
   return (
     <>
       <Navbar/>
-      <Hero/>
+      <main className=" bg-[#ffeaf3] min-h-screen">
+        <Hero />
+        <About />
+        
+      </main>
     </>
   )
 }
